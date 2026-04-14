@@ -1,0 +1,44 @@
+output pf task 3
+
+TrendPulse Task 3 - Data Analysis with Pandas & NumPy!
+=======================================================
+Loaded data: (79, 7)
+
+First 5 rows:
+    post_id                                              title    category  \
+0  47753472  Nothing Ever Happens: Polymarket bot that alwa...      sports   
+1  47728970               Write less code, be more responsible  technology   
+2  47750872                Servo is now available on crates.io  technology   
+3  47753689               Building a CLI for all of Cloudflare  technology   
+4  47756772  GAIA – Open-source framework for building AI a...  technology   
+
+   score  num_comments       author                collected_at  
+0    365           179     m-hodges  2026-04-14T02:52:50.095683  
+1     37            17      orhunp_  2026-04-14T02:52:50.830136  
+2    429           140         ffin  2026-04-14T02:52:51.584233  
+3    265            84    soheilpro  2026-04-14T02:52:52.332224  
+4    102            24  galaxyLogic  2026-04-14T02:52:52.697659  
+
+Average score    : 153
+Average comments : 77
+
+--- NumPy Stats ---
+Mean score    : 153
+Median score  : 75
+Std deviation : 211
+Max score     : 1,392
+Min score     : 5
+
+Most stories in: entertainment (25 stories)
+
+Most commented story: "Filing the corners off my MacBooks..."  — 668 comments
+
+--- Adding new columns ---
+Added: engagement, is_popular
+Average engagement: 0.39
+Popular stories   : 24 / 79
+
+Saved to data/trends_analysed.csv
+
+Task 3 COMPLETE! Ready for Task 4 visualizations!
+Next: Charts from trends_analysed.csv
